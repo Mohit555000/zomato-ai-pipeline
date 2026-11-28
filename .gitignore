@@ -1,0 +1,13 @@
+creds/*
+venv/
+path/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+zomato/target/
+zomato/dbt_packages/
+zomato/logs/
+logs/
+review_embeddings.parquet
+ai/review_embeddings.parquet

@@ -1,0 +1,16 @@
+REVIEW_ID,SENTIMENT_LABEL,SENTIMENT_SCORE,TOPIC,KEY_ISSUE,MODEL,ENRICHED_AT
+1,positive,0.8,packaging,,gemini-3.5-flash-lite,2026-11-25 00:56:52.801 -0800
+2,negative,-0.8,pricing,far too expensive for food quality,gemini-3.5-flash-lite,2026-11-25 00:56:52.801 -0800
+3,neutral,0,other,,gemini-3.5-flash-lite,2026-11-25 00:56:52.801 -0800
+4,positive,0.8,service,,gemini-3.5-flash-lite,2026-11-25 00:56:52.801 -0800
+5,positive,0.8,packaging,,gemini-3.5-flash-lite,2026-11-25 00:56:52.801 -0800
+6,negative,-0.8,packaging,gravy spilled all over the bag,gemini-3.5-flash-lite,2026-11-27 16:24:15.272 -0800
+7,positive,0.9,food quality,,gemini-3.5-flash-lite,2026-11-27 16:24:15.272 -0800
+8,negative,-0.9,food quality,Oily stale and tasteless food,gemini-3.5-flash-lite,2026-11-27 16:24:15.272 -0800
+9,neutral,0,other,,gemini-3.5-flash-lite,2026-11-27 16:24:15.272 -0800
+10,positive,0.9,food quality,,gemini-3.5-flash-lite,2026-11-27 16:24:15.272 -0800
+11,positive,0.8,pricing,,gemini-3.5-flash-lite,2026-11-27 18:27:17.152 -0800
+12,positive,0.9,food quality,,gemini-3.5-flash-lite,2026-11-27 18:27:17.152 -0800
+13,positive,0.8,delivery,,gemini-3.5-flash-lite,2026-11-27 18:27:17.152 -0800
+14,positive,0.8,pricing,,gemini-3.5-flash-lite,2026-11-27 18:27:17.152 -0800
+15,positive,0.8,service,,gemini-3.5-flash-lite,2026-11-27 18:27:17.152 -0800
