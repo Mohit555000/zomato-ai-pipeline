@@ -76,10 +76,7 @@ A sample of the enriched review output is in
    http://localhost:8080 and trigger the `zomato_batch` DAG.
 6. Run an app: `streamlit run ai/text_to_sql.py` or `streamlit run ai/rag_chat.py`.
 
-## Limitations and next steps
+## Next steps
 
-- Incremental models filter on the latest `order_timestamp`, so late-arriving or corrected orders are not picked up.
-- The enrichment script classifies 5 reviews per run, to stay within API limits.
-- The text-to-SQL app relies on a hand-written schema description and a keyword safety check.
-- Tests cover staging and `fct_orders`. Dimensions and marts need more coverage.
-- Planned: deploy on AWS (S3, Athena, scheduled containers) instead of a local Airflow.
+- Deploy on AWS: S3 for storage, Athena for queries, and a scheduled container for the pipeline instead of a local Airflow.
+
